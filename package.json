@@ -1,18 +1,19 @@
 {
   "name": "zeller-checkout-task",
   "version": "1.0.0",
-  "description": "",
+  "description": "Zeller interview checkout task.",
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/app.js"
+    "start": "node dist/main.js",
+    "test": "tsc && node dist/checkout.test.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/artiwork9/zeller-checkout-task.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Arti Laxkar",
   "license": "ISC",
   "homepage": "https://github.com/artiwork9/zeller-checkout-task#readme",
   "devDependencies": {

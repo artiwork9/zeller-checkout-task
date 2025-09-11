@@ -1,0 +1,21 @@
+{
+  "name": "zeller-checkout-task",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artiwork9/zeller-checkout-task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "homepage": "https://github.com/artiwork9/zeller-checkout-task#readme",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
